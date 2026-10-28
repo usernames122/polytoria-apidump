@@ -3843,6 +3843,67 @@
             "Members": [
                 {
                     "MemberType": "Function",
+                    "Name": "Boxcast",
+                    "Parameters": [
+                        {
+                            "Name": "origin",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "size",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "rot",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "direction",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "maxDistance",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "float"
+                            }
+                        },
+                        {
+                            "Name": "ignoreList",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "Array"
+                            }
+                        },
+                        {
+                            "Name": "maxResults",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "Array"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
                     "Name": "CreateExplosion",
                     "Parameters": [
                         {
@@ -4131,6 +4192,60 @@
                     "ReturnType": {
                         "Category": "Primitive",
                         "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "Spherecast",
+                    "Parameters": [
+                        {
+                            "Name": "origin",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "radius",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "float"
+                            }
+                        },
+                        {
+                            "Name": "direction",
+                            "Type": {
+                                "Category": "DataType",
+                                "Name": "Vector3"
+                            }
+                        },
+                        {
+                            "Name": "maxDistance",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "float"
+                            }
+                        },
+                        {
+                            "Name": "ignoreList",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "Array"
+                            }
+                        },
+                        {
+                            "Name": "maxResults",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "Array"
                     },
                     "Security": "None",
                     "ThreadSafety": "Unsafe"
@@ -5727,6 +5842,27 @@
                     "Tags": [
                         "ReadOnly"
                     ]
+                },
+                {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Name": "Trusted",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": false,
+                        "CanSave": false
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
                 }
             ],
             "Name": "HttpResponseData",
@@ -5930,6 +6066,17 @@
                     "ReturnType": {
                         "Category": "Primitive",
                         "Name": "Array"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "GetLimits",
+                    "Parameters": [],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "HttpServiceLimits"
                     },
                     "Security": "None",
                     "ThreadSafety": "Unsafe"
@@ -7620,6 +7767,25 @@
                 },
                 {
                     "MemberType": "Function",
+                    "Name": "GetAxisValue",
+                    "Parameters": [
+                        {
+                            "Name": "keyCode",
+                            "Type": {
+                                "Category": "Enum",
+                                "Name": "KeyCode"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "float"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
                     "Name": "GetButton",
                     "Parameters": [
                         {
@@ -7849,6 +8015,25 @@
                     "ReturnType": {
                         "Category": "Class",
                         "Name": "InputActionVector2"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "IsKeyDown",
+                    "Parameters": [
+                        {
+                            "Name": "keyCode",
+                            "Type": {
+                                "Category": "Enum",
+                                "Name": "KeyCode"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
                     },
                     "Security": "None",
                     "ThreadSafety": "Unsafe"
@@ -9174,7 +9359,66 @@
             "Members": [
                 {
                     "MemberType": "Event",
+                    "Name": "HoldBegan",
+                    "Parameters": [
+                        {
+                            "Name": "argument1",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        }
+                    ],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
+                    "Name": "HoldEnded",
+                    "Parameters": [
+                        {
+                            "Name": "argument1",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        }
+                    ],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
                     "Name": "Interacted",
+                    "Parameters": [
+                        {
+                            "Name": "argument1",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        }
+                    ],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
+                    "Name": "PromptHidden",
+                    "Parameters": [],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
+                    "Name": "PromptShown",
+                    "Parameters": [],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
+                    "Name": "TriggerEnded",
                     "Parameters": [
                         {
                             "Name": "argument1",
@@ -9199,6 +9443,28 @@
                             }
                         }
                     ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "InputHoldBegin",
+                    "Parameters": [],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "InputHoldEnd",
+                    "Parameters": [],
                     "ReturnType": {
                         "Category": "Primitive",
                         "Name": "null"
@@ -9249,6 +9515,27 @@
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
+                    "Name": "Clickable",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
                     "Name": "Enabled",
                     "Security": {
                         "Read": "None",
@@ -9262,6 +9549,48 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Exclusivity",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "PromptExclusivity"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "GamepadKeyCode",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "KeyCode"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -9304,6 +9633,27 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "KeyCode",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "KeyCode"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -9397,6 +9747,27 @@
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
+                    "Name": "RequiresLineOfSight",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
                     "Name": "Scale",
                     "Security": {
                         "Read": "None",
@@ -9418,6 +9789,27 @@
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
+                    "Name": "Style",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "PromptStyle"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
                     "Name": "Subtitle",
                     "Security": {
                         "Read": "None",
@@ -9431,10 +9823,7 @@
                     "ValueType": {
                         "Category": "Class",
                         "Name": "Subtitle[/color]\")] string"
-                    },
-                    "Tags": [
-                        "ReadOnly"
-                    ]
+                    }
                 },
                 {
                     "Category": "Appearance",
@@ -9473,6 +9862,27 @@
                     "ValueType": {
                         "Category": "Enum",
                         "Name": "UIMode"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "UIOffset",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Vector2"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -9601,6 +10011,27 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "float"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Projector",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Class",
+                        "Name": "ImageAsset"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -9926,6 +10357,27 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "float"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Visible",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -12395,6 +12847,32 @@
         {
             "Members": [
                 {
+                    "MemberType": "Function",
+                    "Name": "FromID",
+                    "Parameters": [
+                        {
+                            "Name": "caller",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Script"
+                            }
+                        },
+                        {
+                            "Name": "id",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int64"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "PTAudioAsset"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Name": "AudioID",
@@ -12421,6 +12899,32 @@
         },
         {
             "Members": [
+                {
+                    "MemberType": "Function",
+                    "Name": "FromID",
+                    "Parameters": [
+                        {
+                            "Name": "caller",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Script"
+                            }
+                        },
+                        {
+                            "Name": "id",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int64"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "PTImageAsset"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
@@ -12470,6 +12974,32 @@
         {
             "Members": [
                 {
+                    "MemberType": "Function",
+                    "Name": "FromID",
+                    "Parameters": [
+                        {
+                            "Name": "caller",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Script"
+                            }
+                        },
+                        {
+                            "Name": "id",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int64"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "PTMeshAnimationAsset"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Name": "AssetID",
@@ -12497,6 +13027,32 @@
         {
             "Members": [
                 {
+                    "MemberType": "Function",
+                    "Name": "FromID",
+                    "Parameters": [
+                        {
+                            "Name": "caller",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Script"
+                            }
+                        },
+                        {
+                            "Name": "id",
+                            "Type": {
+                                "Category": "Primitive",
+                                "Name": "int64"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "PTMeshAsset"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Name": "AssetID",
@@ -12512,6 +13068,27 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "int64"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Texture",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Class",
+                        "Name": "ImageAsset"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -20926,6 +21503,17 @@
                     "ThreadSafety": "Unsafe"
                 },
                 {
+                    "MemberType": "Function",
+                    "Name": "Unfocus",
+                    "Parameters": [],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Name": "AutoSize",
@@ -22266,6 +22854,42 @@
                 {
                     "Name": "JetBrainsMono",
                     "Value": 12
+                },
+                {
+                    "Name": "BetterVCR",
+                    "Value": 13
+                },
+                {
+                    "Name": "Unageo",
+                    "Value": 14
+                },
+                {
+                    "Name": "ModrntUrban",
+                    "Value": 15
+                },
+                {
+                    "Name": "DSEG7",
+                    "Value": 16
+                },
+                {
+                    "Name": "Anton",
+                    "Value": 17
+                },
+                {
+                    "Name": "BebasNeue",
+                    "Value": 18
+                },
+                {
+                    "Name": "Kalam",
+                    "Value": 19
+                },
+                {
+                    "Name": "Caveat",
+                    "Value": 20
+                },
+                {
+                    "Name": "Sora",
+                    "Value": 21
                 }
             ],
             "Name": "FontPreset"
@@ -22547,6 +23171,30 @@
                     "Value": 4194312
                 },
                 {
+                    "Name": "Pause",
+                    "Value": 4194313
+                },
+                {
+                    "Name": "Print",
+                    "Value": 4194314
+                },
+                {
+                    "Name": "SysReq",
+                    "Value": 4194315
+                },
+                {
+                    "Name": "Clear",
+                    "Value": 4194316
+                },
+                {
+                    "Name": "Home",
+                    "Value": 4194317
+                },
+                {
+                    "Name": "End",
+                    "Value": 4194318
+                },
+                {
                     "Name": "Left",
                     "Value": 4194319
                 },
@@ -22647,6 +23295,54 @@
                     "Value": 4194343
                 },
                 {
+                    "Name": "F13",
+                    "Value": 4194344
+                },
+                {
+                    "Name": "F14",
+                    "Value": 4194345
+                },
+                {
+                    "Name": "F15",
+                    "Value": 4194346
+                },
+                {
+                    "Name": "F16",
+                    "Value": 4194347
+                },
+                {
+                    "Name": "F17",
+                    "Value": 4194348
+                },
+                {
+                    "Name": "F18",
+                    "Value": 4194349
+                },
+                {
+                    "Name": "F19",
+                    "Value": 4194350
+                },
+                {
+                    "Name": "F20",
+                    "Value": 4194351
+                },
+                {
+                    "Name": "F21",
+                    "Value": 4194352
+                },
+                {
+                    "Name": "F22",
+                    "Value": 4194353
+                },
+                {
+                    "Name": "F23",
+                    "Value": 4194354
+                },
+                {
+                    "Name": "F24",
+                    "Value": 4194355
+                },
+                {
                     "Name": "KpMultiply",
                     "Value": 4194433
                 },
@@ -22713,6 +23409,10 @@
                 {
                     "Name": "Hyper",
                     "Value": 4194371
+                },
+                {
+                    "Name": "Help",
+                    "Value": 4194373
                 },
                 {
                     "Name": "Unknown",
@@ -23061,6 +23761,10 @@
                 {
                     "Name": "GamepadDpadRight",
                     "Value": 1014
+                },
+                {
+                    "Name": "GamepadMisc1",
+                    "Value": 1015
                 },
                 {
                     "Name": "GamepadPaddle1",
@@ -23462,6 +24166,40 @@
         {
             "Items": [
                 {
+                    "Name": "OnePerButton",
+                    "Value": 0
+                },
+                {
+                    "Name": "OneGlobally",
+                    "Value": 1
+                },
+                {
+                    "Name": "AlwaysShow",
+                    "Value": 2
+                }
+            ],
+            "Name": "PromptExclusivity"
+        },
+        {
+            "Items": [
+                {
+                    "Name": "Classic",
+                    "Value": 0
+                },
+                {
+                    "Name": "Style1",
+                    "Value": 1
+                },
+                {
+                    "Name": "Style2",
+                    "Value": 2
+                }
+            ],
+            "Name": "PromptStyle"
+        },
+        {
+            "Items": [
+                {
                     "Name": "Auto",
                     "Value": -1
                 },
@@ -23821,5 +24559,5 @@
             "Name": "VerticalAlignment"
         }
     ],
-    "Version": "2.0.25"
+    "Version": "2.0.26"
 }
