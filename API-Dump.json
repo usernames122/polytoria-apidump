@@ -2065,6 +2065,27 @@
                     "Tags": [
                         "ReadOnly"
                     ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Visible",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
                 }
             ],
             "Name": "CharacterModel",
@@ -3625,6 +3646,27 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Data",
+                    "MemberType": "Property",
+                    "Name": "NetRenderTime",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": false,
+                        "CanSave": false
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "double"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -5562,6 +5604,117 @@
                 "Abstract",
                 "NotCreatable"
             ]
+        },
+        {
+            "Members": [
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "AlwaysOnTop",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "Enabled",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "FillColor",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Color"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "OutlineColor",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "DataType",
+                        "Name": "Color"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "OutlineSize",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "float"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                }
+            ],
+            "Name": "Highlight",
+            "Superclass": "Instance"
         },
         {
             "Members": [
@@ -11516,6 +11669,27 @@
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
+                    "Name": "MovementMode",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Enum",
+                        "Name": "PlayerMovementMode"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
                     "Name": "NametagOffset",
                     "Security": {
                         "Read": "None",
@@ -12336,6 +12510,28 @@
             "Members": [
                 {
                     "MemberType": "Event",
+                    "Name": "Invoked",
+                    "Parameters": [
+                        {
+                            "Name": "argument1",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "NetMessage"
+                            }
+                        },
+                        {
+                            "Name": "argument2",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        }
+                    ],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Event",
                     "Name": "InvokedClient",
                     "Parameters": [
                         {
@@ -12373,7 +12569,7 @@
                 },
                 {
                     "MemberType": "Function",
-                    "Name": "InvokeClient",
+                    "Name": "Invoke",
                     "Parameters": [
                         {
                             "Name": "msg",
@@ -12387,6 +12583,32 @@
                             "Type": {
                                 "Category": "Class",
                                 "Name": "Player"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "InvokeClient",
+                    "Parameters": [
+                        {
+                            "Name": "player",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        },
+                        {
+                            "Name": "msg",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "NetMessage"
                             }
                         }
                     ],
@@ -14423,6 +14645,17 @@
                 },
                 {
                     "MemberType": "Function",
+                    "Name": "CanSetNetworkOwnership",
+                    "Parameters": [],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
                     "Name": "GetCollisionLayer",
                     "Parameters": [
                         {
@@ -14452,6 +14685,28 @@
                             }
                         }
                     ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "GetNetworkOwner",
+                    "Parameters": [],
+                    "ReturnType": {
+                        "Category": "Class",
+                        "Name": "Player"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "GetNetworkOwnershipAuto",
+                    "Parameters": [],
                     "ReturnType": {
                         "Category": "Primitive",
                         "Name": "bool"
@@ -14572,6 +14827,36 @@
                             }
                         }
                     ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "SetNetworkOwner",
+                    "Parameters": [
+                        {
+                            "Name": "plr",
+                            "Type": {
+                                "Category": "Class",
+                                "Name": "Player"
+                            }
+                        }
+                    ],
+                    "ReturnType": {
+                        "Category": "Primitive",
+                        "Name": "null"
+                    },
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
+                {
+                    "MemberType": "Function",
+                    "Name": "SetNetworkOwnershipAuto",
+                    "Parameters": [],
                     "ReturnType": {
                         "Category": "Primitive",
                         "Name": "null"
@@ -14992,6 +15277,27 @@
                     ]
                 },
                 {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "ChatBubbleVisible",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
                     "Category": "Data",
                     "MemberType": "Property",
                     "Name": "ChatColor",
@@ -15218,27 +15524,6 @@
                     "ValueType": {
                         "Category": "Primitive",
                         "Name": "float"
-                    },
-                    "Tags": [
-                        "ReadOnly"
-                    ]
-                },
-                {
-                    "Category": "Appearance",
-                    "MemberType": "Property",
-                    "Name": "MovementMode",
-                    "Security": {
-                        "Read": "None",
-                        "Write": "None"
-                    },
-                    "Serialization": {
-                        "CanLoad": true,
-                        "CanSave": true
-                    },
-                    "ThreadSafety": "Unsafe",
-                    "ValueType": {
-                        "Category": "Enum",
-                        "Name": "PlayerMovementMode"
                     },
                     "Tags": [
                         "ReadOnly"
@@ -16052,6 +16337,27 @@
                     },
                     "Security": "None",
                     "ThreadSafety": "Unsafe"
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "AutoNetworkOwnership",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
                 },
                 {
                     "Category": "Data",
@@ -17224,6 +17530,13 @@
         },
         {
             "Members": [
+                {
+                    "MemberType": "Event",
+                    "Name": "Errored",
+                    "Parameters": [],
+                    "Security": "None",
+                    "ThreadSafety": "Unsafe"
+                },
                 {
                     "MemberType": "Function",
                     "Name": "Call",
@@ -18651,6 +18964,27 @@
                     },
                     "Security": "None",
                     "ThreadSafety": "Unsafe"
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "DisplayName",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "string"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
                 },
                 {
                     "Category": "Appearance",
@@ -22844,11 +23178,11 @@
                     "Value": 9
                 },
                 {
-                    "Name": "Papyrus",
+                    "Name": "IMFellEnglish",
                     "Value": 10
                 },
                 {
-                    "Name": "ComicSansMS",
+                    "Name": "ComicRelief",
                     "Value": 11
                 },
                 {
@@ -24559,5 +24893,5 @@
             "Name": "VerticalAlignment"
         }
     ],
-    "Version": "2.0.26"
+    "Version": "2.0.27"
 }
