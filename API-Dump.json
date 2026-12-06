@@ -5673,6 +5673,27 @@
                 {
                     "Category": "Appearance",
                     "MemberType": "Property",
+                    "Name": "IgnoreTransparent",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "bool"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
                     "Name": "OutlineColor",
                     "Security": {
                         "Read": "None",
@@ -24893,5 +24914,5 @@
             "Name": "VerticalAlignment"
         }
     ],
-    "Version": "2.0.27"
+    "Version": "2.0.28"
 }
