@@ -11667,6 +11667,27 @@
                     ]
                 },
                 {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "MaxSlopeAngle",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "float"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
                     "Category": "Data",
                     "MemberType": "Property",
                     "Name": "MoveTarget",
@@ -16015,6 +16036,27 @@
                     "Category": "Appearance",
                     "MemberType": "Property",
                     "Name": "MaxHealth",
+                    "Security": {
+                        "Read": "None",
+                        "Write": "None"
+                    },
+                    "Serialization": {
+                        "CanLoad": true,
+                        "CanSave": true
+                    },
+                    "ThreadSafety": "Unsafe",
+                    "ValueType": {
+                        "Category": "Primitive",
+                        "Name": "float"
+                    },
+                    "Tags": [
+                        "ReadOnly"
+                    ]
+                },
+                {
+                    "Category": "Appearance",
+                    "MemberType": "Property",
+                    "Name": "MaxSlopeAngle",
                     "Security": {
                         "Read": "None",
                         "Write": "None"
@@ -24914,5 +24956,5 @@
             "Name": "VerticalAlignment"
         }
     ],
-    "Version": "2.0.28"
+    "Version": "2.0.29"
 }
